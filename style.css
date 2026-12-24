@@ -1,0 +1,571 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #f9fafb;
+  color: #111;
+}
+
+/* header {
+  background-color: #c0d2f8;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+nav ul li {
+  font-size: 0.9rem;
+}
+
+.estimate-btn {
+  background-color: #ffe600;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+} */
+
+/* Header and Nav */
+header {
+  background-color: #d1e0fd; /* Soft light-blue matching white */
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  height: 35px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+nav .logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+  color: #222;
+}
+
+/* Navigation Menu */
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 0.95rem;
+  color: #333;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Hover effect */
+nav ul li a:hover {
+  color: #0e62ff;
+}
+
+/* Active section highlight */
+nav ul li a.active {
+  color: #0e62ff;
+  font-weight: 600;
+}
+
+nav ul li a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background-color: #0e62ff;
+  border-radius: 2px;
+}
+
+.hero {
+  text-align: left;
+  padding: 4rem 2rem;
+}
+
+.hero .tagline {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.hero .subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 3rem;
+}
+
+.illustration img {
+  max-width: 80%;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+.scroll {
+  text-align: center;
+  margin-top: 2rem;
+  color: #555;
+}
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 50%;
+}
+
+.hero-image {
+  flex: 1 1 45%;
+  text-align: center;
+}
+
+.hero-image img {
+  max-width: 65%;
+  height: auto;
+}
+
+/* Services Section */
+.services-section {
+  background: #f9f9fb;
+  padding: 4rem 2rem;
+}
+
+.services-wrapper {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.services-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Use this only for the heading */
+.services-menu .services-Head {
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  background-color: #ffe600; /* Bright yellow */
+  border-radius: 12px;
+  font-weight: bold;
+  text-align: center;
+  cursor: default;
+  color: #000;
+}
+
+/* All other list items */
+.services-menu ul li:not(.services-Head) {
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  background-color: white;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-align: left;
+}
+
+/* Highlight active selected service tab (excluding heading) */
+.services-menu ul li.active:not(.services-Head) {
+  background-color: #ffe600; /* Yellow background for selected tab */
+  color: #000; /* Black text for contrast */
+  font-weight: bold;
+}
+
+/* Content section styling */
+.services-content {
+  flex: 1;
+  background-color: #f1f3f8;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.services-content h2 {
+  margin-top: 0;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: black;
+}
+
+/* Services Section
+.services-section {
+  background: #f9f9fb;
+  padding: 4rem 2rem;
+}
+
+.services-wrapper {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.services-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Use this only for the heading */
+.services-menu .services-Head {
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  background-color: #ffe600; /* Bright yellow */
+  border-radius: 12px;
+  font-weight: bold;
+  text-align: center;
+  cursor: default;
+  color: #000;
+}
+
+/* All other list items */
+.services-menu ul li:not(.services-Head) {
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  background-color: white;
+  border-radius: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-align: left;
+}
+
+/* Content section styling */
+.services-menu li.active,
+.services-content {
+  flex: 1;
+  background-color: #f1f3f8;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.services-content h2 {
+  margin-top: 0;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: black;
+}
+*/
+
+/* 
+/* Technology Stack Section */
+.tech-stack-section {
+  background: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.tech-icons {
+  display: flex;
+  justify-content: center;
+  gap: 5.5rem;
+  margin: 2rem 0;
+}
+
+.tech img {
+  width: 60px;
+  height: 60px;
+  opacity: 0.4;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.tech.active img,
+.tech:hover img {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.tech-description {
+  max-width: 800px;
+  margin: auto;
+}
+*/
+
+/* Section Styling */
+.tech-stack-section {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.tech-stack-section h1 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Icons Grid */
+.tech-icons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.tech-icons .tech img {
+  width: 80px; /* larger icons */
+  height: auto;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+
+.tech-icons .tech:hover img {
+  transform: scale(1.15);
+  filter: brightness(1.1);
+}
+
+/* Description Container */
+.tech-description-container {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Hide all by default */
+.tech-description {
+  display: none;
+  text-align: left;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Show active one */
+.tech-description.active {
+  display: block;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* About Us Section */
+.about-section {
+  padding: 4rem 2rem;
+  background-color: #f9f9fb;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.about-header {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about-text {
+  flex: 1 1 50%;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.about-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 3rem;
+  justify-content: space-between;
+}
+
+.metric-box {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 0.5rem;
+  flex: 1 1 22%;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.metric-box span {
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: block;
+}
+
+.metric-box .highlight {
+  background-color: #ffe600;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+.about-brands {
+  margin-top: 4rem;
+  text-align: center;
+}
+
+.about-brands .clients-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.about-brands img {
+  height: 70px;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+}
+
+.about-brands img:hover {
+  opacity: 1;
+}
+
+.faq-section {
+  padding: 1px 20px;
+  background-color: #f9fafe;
+  max-width: 900px;
+  margin: auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.faq-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.faq-item {
+  background: #fff;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 18px 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  outline: none;
+}
+
+.faq-toggle {
+  font-size: 1.4rem;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 20px 20px 20px;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.faq-answer.show {
+  display: block;
+}
+
+.faq-question.active .faq-toggle {
+  transform: rotate(180deg);
+}

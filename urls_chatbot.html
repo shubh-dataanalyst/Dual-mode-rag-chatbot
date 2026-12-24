@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom URLs QA Chatbot</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: linear-gradient(to right, #dbeafe, #e0f2fe);
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      .back-button {
+        position: absolute;
+        top: 20px;
+        left: 30px;
+        font-size: 20px;
+        text-decoration: none;
+        color: #0d6efd;
+        font-weight: 600;
+      }
+
+      .back-button:hover {
+        text-decoration: underline;
+        color: #0a58ca;
+      }
+
+      .heading {
+        text-align: center;
+        margin-top: 70px;
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #1f2937;
+      }
+
+      .container-box {
+        margin-top: 50px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 40px;
+        padding-bottom: 60px;
+      }
+
+      .url-section,
+      .qa-section {
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        flex: 1;
+        min-width: 300px;
+        max-width: 500px;
+        transition: all 0.3s ease;
+      }
+
+      .url-section:hover,
+      .qa-section:hover {
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+      }
+
+      .url-section h5,
+      .qa-section h5 {
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #0f172a;
+      }
+
+      .form-control {
+        margin-bottom: 15px;
+        border-radius: 10px;
+        border: 1px solid #ced4da;
+      }
+
+      .form-control:focus {
+        box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+      }
+
+      #submit-urls,
+      #ask-btn {
+        width: 100%;
+        font-weight: 600;
+        border-radius: 10px;
+        padding: 10px 0;
+        transition: background-color 0.3s;
+      }
+
+      #submit-urls:hover {
+        background-color: #0a58ca;
+      }
+
+      #ask-btn:hover {
+        background-color: #157347;
+      }
+
+      #answer {
+        margin-top: 20px;
+        padding: 18px;
+        background: #f8fafc;
+        border-radius: 12px;
+        min-height: 80px;
+        font-weight: 500;
+        border-left: 5px solid #0d6efd;
+      }
+
+      ul {
+        padding-left: 20px;
+      }
+
+      li {
+        color: #1e293b;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Back Button -->
+    <a href="/" class="back-button">&larr; Back to Home</a>
+
+    <!-- Heading -->
+    <div class="heading">Custom URLs QA Chatbot</div>
+
+    <!-- Main Container -->
+    <div class="container container-box">
+      <!-- URL Input Section -->
+      <div class="url-section">
+        <h5>Enter 3 URLs</h5>
+        <input
+          type="url"
+          class="form-control"
+          id="url1"
+          placeholder="Enter URL 1"
+        />
+        <input
+          type="url"
+          class="form-control"
+          id="url2"
+          placeholder="Enter URL 2"
+        />
+        <input
+          type="url"
+          class="form-control"
+          id="url3"
+          placeholder="Enter URL 3"
+        />
+        <button class="btn btn-primary mt-2" id="submit-urls">
+          Submit URLs
+        </button>
+      </div>
+
+      <!-- QA Section -->
+      <div class="qa-section">
+        <h5>Ask a Question</h5>
+        <input
+          type="text"
+          class="form-control"
+          id="question"
+          placeholder="Type your question here..."
+        />
+        <button class="btn btn-success mt-2" id="ask-btn" disabled>Ask</button>
+        <div id="answer" class="mt-3">Answer will appear here.</div>
+      </div>
+    </div>
+
+   <script>
+  let urlsLoaded = false;
+  const askBtn = document.getElementById("ask-btn");
+
+  document.getElementById("submit-urls").addEventListener("click", () => {
+    const urls = [
+      document.getElementById("url1").value.trim(),
+      document.getElementById("url2").value.trim(),
+      document.getElementById("url3").value.trim(),
+    ];
+
+    // Filter only non-empty URLs
+    const validUrls = urls.filter((url) => url);
+    if (validUrls.length === 0) {
+      alert("Please enter at least one URL.");
+      return;
+    }
+
+    fetch("/load_urls", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ urls: validUrls })  // Use only valid URLs
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.message) {
+          alert(" URLs submitted successfully!");
+          urlsLoaded = true;
+          askBtn.disabled = false;
+        } else {
+          throw new Error(data.error || "Failed to load.");
+        }
+      })
+      .catch((err) => {
+        alert(" Failed to load URLs: " + err.message);
+      });
+  });
+
+  askBtn.addEventListener("click", () => {
+    if (!urlsLoaded) {
+      alert(" Please submit the URLs first.");
+      return;
+    }
+
+    const question = document.getElementById("question").value.trim();
+    if (!question) {
+      alert("Please enter a question.");
+      return;
+    }
+
+    document.getElementById("answer").innerHTML = "⏳ Processing...";
+
+    fetch("/ask_from_urls", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question }),
+    })
+      .then((res) => res.json())
+      .then((data) => {
+        if (data.answer) {
+          let answerHTML = `<strong>Answer:</strong> ${data.answer}`;
+          if (data.sources && data.sources.length > 0) {
+            answerHTML += `<br><strong>🔗 Sources:</strong><ul>`;
+            data.sources.forEach((src) => {
+              answerHTML += `<li>${src}</li>`;
+            });
+            answerHTML += `</ul>`;
+          }
+          document.getElementById("answer").innerHTML = answerHTML;
+        } else {
+          document.getElementById("answer").textContent =
+            " No answer returned.";
+        }
+      })
+      .catch((err) => {
+        document.getElementById("answer").textContent =
+          "Error fetching answer: " + err.message;
+      });
+  });
+</script>
+
+  </body>
+</html>

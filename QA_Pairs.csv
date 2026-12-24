@@ -1,0 +1,51 @@
+ID,Question,Ground Truth
+1,What is the name of the company?,The company is SoftTech Creation.
+2,What type of company is SoftTech Creation?,It is a software development company.
+3,How many years of web development experience does the company have?,The company has over 12 years of web development experience.
+4,How many web projects has the company completed?,The company has delivered more than 150 web projects.
+5,How many clients has the company served?,The company has served over 80 clients.
+6,What is the company's client satisfaction rate?,The company has a 95% client satisfaction rate.
+7,What development methodology does the company use?,The company follows Agile development methodology.
+8,What is the main goal of the company?,To build scalable secure and user-friendly digital solutions.
+9,What industries has the company worked with?,Healthcare finance e-commerce education and technology startups.
+10,What does SoftTech Creation focus on besides writing code?,The company focuses on creating digital experiences that deliver measurable results.
+11,What services does SoftTech Creation provide?,Web development mobile development machine learning UI/UX design API integration and ideation & evaluation.
+12,Does the company provide web development services?,Yes.
+13,Does the company provide mobile application development?,Yes.
+14,Does the company provide machine learning solutions?,Yes.
+15,Does the company provide UI/UX design services?,Yes.
+16,Does the company provide API integration services?,Yes.
+17,Does the company provide product ideation services?,Yes.
+18,What frontend framework does the company use?,Vue.js.
+19,What backend framework does the company use?,Flask.
+20,Which programming language is mainly used?,Python.
+21,How many years of mobile development experience does the company have?,More than 12 years.
+22,What mobile development technologies does the company use?,"The company uses native Android and iOS development, as well as cross-platform technologies like Flutter and React Native."
+23,Which mobile platforms does the company support?,Android iOS and cross-platform development.
+24,Which cross-platform technologies are mentioned?,Flutter and React Native.
+25,Does the company provide post-launch support for mobile apps?,Yes.
+26,Does the company support iOS application development?,Yes.
+27,How many machine learning applications has the company delivered?,More than 50 ML-powered applications.
+28,Which deep learning frameworks are mentioned?,TensorFlow and PyTorch.
+29,Does the company provide NLP solutions?,Yes.
+30,Can the company integrate payment gateways?,Yes.
+31,How many third-party platforms has the company integrated?,More than 30 platforms.
+32,How many API integrations has the company completed?,More than 100 secure API integrations.
+33,Which payment gateway is mentioned?,Stripe.
+34,Which authentication methods are used?,OAuth2 and JWT.
+35,Which API types does the company support?,REST SOAP and GraphQL.
+36,What types of systems can the company integrate with?,"The company can integrate with third?party platforms such as CRMs, ERPs, payment gateways, and analytics systems."
+37,What is Flask?,A lightweight Python microframework for building web applications.
+38,What is Python used for?,Web development AI automation and data analysis.
+39,What is Vue.js?,A progressive JavaScript framework for building user interfaces.
+40,What is WooCommerce?,A WordPress plugin for building e-commerce websites.
+41,How many years has the company worked on its products?,More than 12 years.
+42,How many happy clients does the company have?,40 happy clients.
+43,How many years has the company operated as a software house?,6 years.
+44,How many great projects has the company completed worldwide?,More than 60 projects.
+45,How many businesses have chosen the company's services?,More than 20 businesses.
+46,What is the starting cost of customized software development?,Projects typically start at $5000.
+47,How long does a standard MVP usually take?,Between 8 and 12 weeks.
+48,Does the company provide post-launch maintenance?,Yes.
+49,Can the company integrate with existing systems?,Yes including CRMs ERPs payment gateways and analytics platforms.
+50,Which industries has the company served?,Healthcare eCommerce EdTech Real Estate and Fintech.

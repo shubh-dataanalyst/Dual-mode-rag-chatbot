@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>SoftTech Creation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo">SoftTech Creation</div>
+      <ul>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#tech-stack" class="nav-link">Technologies</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a class="nav-link" href="{{ url_for('urls_chatbot') }}">Chatbot (URLs)</a></li>
+
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="tagline"><b>Custom software development services</b></p>
+        <h1>
+          Your Dedicated Team To<br />Create Software That<br />Amazes Users
+        </h1>
+        <p class="subtitle">
+          From MVP to fully custom-made web & mobile solutions,<br />
+          we can turn your ideas into pixels
+        </p>
+      </div>
+      <div class="hero-image">
+        <img src="{{ url_for('static', filename='mock-illustration.png') }}" alt="Illustration" />
+      </div>
+    </div>
+
+    <div class="scroll">
+      <span>⬇</span>
+      <p>Scroll down to explore!</p>
+    </div>
+  </section>
+
+
+  <section class="services-section" id="services">
+    <br>
+    <div class="services-wrapper">
+      <div class="services-menu">
+        <ul class="services-menu">
+          <li onclick="showContent('ptype')">Product Types</li>
+          <li onclick="showContent('web')">Web Development</li>
+          <li onclick="showContent('ideation')">Ideation & Evaluation</li>
+          <li onclick="showContent('mobile')">Mobile Development</li>
+          <li onclick="showContent('ml')">Machine Learning</li>
+          <li onclick="showContent('uiux')">UI/UX Design</li>
+          <li onclick="showContent('api')">API Integration</li>
+        </ul>
+      </div>
+      <div class="services-content">
+        <div id="ptype" class="service-block">
+          <h2>Product Type</h2>
+          <p> We create high-performing, user-friendly, accessible, and secure website solutions that prioritize your
+            customers’ needs and enhance your brand's digital presence. With over <strong>12 years</strong> of hands-on
+            experience in web development, our team has successfully delivered more than <strong>150+ projects</strong>
+            across various industries — from startups to established enterprises. By focusing on clean, responsive
+            designs and performance-optimized code, we help businesses transition smoothly into the digital landscape.
+            Our goal is to create modern, scalable platforms that support long-term growth, reduce maintenance overhead,
+            and adapt to evolving user expectations and market demands. </p>
+          <p> Since our inception, we’ve maintained a strong commitment to delivering high-quality web products. Backed
+            by over a <strong>decade of proven experience</strong>, our developers specialize in leading technologies
+            including <strong>Vue.js</strong>, <strong>JavaScript</strong>, <strong>Flask</strong>,
+            <strong>Python</strong>, <strong>WordPress</strong>, and <strong>WooCommerce</strong>. With a tech stack
+            that covers both frontend and backend ecosystems, we’ve helped over <strong>80 clients</strong> build
+            secure, fast, and engaging applications. Our Agile development model emphasizes iterative delivery,
+            transparency, and continuous feedback, ensuring that every solution evolves with client input and real-time
+            market needs. We excel in creating everything from dynamic web applications to robust e-commerce platforms,
+            always prioritizing maintainability, speed, and seamless user experience.
+          </p>
+          <p> Our team culture thrives on innovation and accountability — qualities that have led us to maintain a
+            <strong>95% client satisfaction rate</strong>. Every project we take on is future-proof by design, ensuring
+            longevity and ease of updates in a rapidly changing digital world. At MPC, we don’t just write code — we
+            craft digital experiences that deliver measurable results, turning business ideas into sustainable digital
+            products.
+          </p>
+        </div>
+
+        <div id="web" class="service-block" , style="display: none">
+          <h2>Web Development</h2>
+          <p>
+            We create high-performing, user-centric, accessible, and secure website solutions that elevate your brand’s
+            digital presence and maximize user engagement. With over <strong>12 years</strong> of industry experience,
+            our web development team has successfully delivered <strong>150+ bespoke projects</strong> across diverse
+            domains — including healthcare, finance, e-commerce, education, and technology startups. Our approach
+            prioritizes responsiveness, clean design, and performance-optimized code to ensure each platform not only
+            looks exceptional but functions seamlessly across all devices and user scenarios.
+          </p>
+
+          <p>
+            From concept to launch, our team focuses on building scalable, maintainable, and future-ready web platforms
+            tailored to evolving business objectives. We specialize in full-stack development, covering modern frontend
+            frameworks like <strong>Vue.js</strong> and <strong>JavaScript</strong>, as well as robust backend
+            technologies such as <strong>Python</strong>, <strong>Flask</strong>, <strong>WordPress</strong>, and
+            <strong>WooCommerce</strong>. Whether it’s a dynamic web portal, a custom CMS, or a high-traffic e-commerce
+            store, we ensure that every line of code contributes to speed, security, and usability. Our solutions are
+            compliant with industry standards and accessibility guidelines, creating an inclusive experience for all
+            users.
+          </p>
+          <p>
+            Driven by a culture of innovation and accountability, our developers stay ahead of tech trends, enabling us
+            to deliver long-lasting digital products with a <strong>95% client satisfaction rate</strong>. Every website
+            we develop is built with performance, SEO, and user engagement in mind. At SoftTech Creation, we don’t just
+            develop websites — we engineer intuitive digital experiences that convert visitors into customers and ideas
+            into impact.
+          </p>
+
+        </div>
+
+        <div id="ideation" class="service-block" style="display: none">
+          <h2>Ideation & Evaluation</h2>
+
+          <p>
+            At SoftTech Creation, we believe that every successful digital product starts with a strong foundation — and
+            that foundation is built during the Ideation & Evaluation phase. Our process begins by understanding your
+            vision, business goals, and target audience in depth. Through collaborative brainstorming sessions, market
+            research, and competitor analysis, we help refine raw ideas into viable product concepts. Whether you’re
+            starting from scratch or improving an existing solution, our team provides the strategic thinking and
+            technical insights needed to define a clear direction.
+          </p>
+
+          <p>
+            With over <strong>12 years of experience</strong> working across diverse industries, we’ve helped clients
+            transform over <strong>100+ initial ideas</strong> into actionable development blueprints. Our team
+            leverages proven frameworks like Design Thinking and Lean Startup methodologies to validate assumptions
+            early and reduce risks. From user persona creation to feature prioritization, every step is designed to
+            align product functionality with user expectations and market demand. We also perform technical feasibility
+            assessments to ensure that what you envision is achievable within your timeline and budget.
+          </p>
+
+          <p>
+            Our Ideation & Evaluation services include user journey mapping, wireframe prototyping, technical
+            architecture planning, and requirement documentation. These artifacts serve as a roadmap for the development
+            team and provide stakeholders with a shared understanding of the project’s scope. By investing in a
+            thoughtful pre-development process, our clients save both time and money — avoiding rework and ensuring
+            smoother execution. At SoftTech Creation, we don’t just build software; we partner with you from day one to
+            shape smart, scalable products that stand the test of time.
+          </p>
+
+        </div>
+
+        <div id="mobile" class="service-block" style="display: none">
+          <h2>Mobile Development</h2>
+
+          <p>
+            At SoftTech Creation, we specialize in delivering powerful and intuitive mobile applications that drive user
+            engagement and business growth. With the world rapidly shifting to mobile-first experiences, our team is
+            dedicated to creating high-performing apps that are secure, scalable, and user-friendly. Whether you need a
+            native app for Android or iOS, or a cross-platform solution using technologies like Flutter or React Native,
+            we tailor every project to match your unique goals and audience expectations. Our mobile development journey
+            begins with a deep understanding of your brand, end-users, and functional needs.
+          </p>
+
+          <p>
+            With over <strong>12 years of industry experience</strong> and more than <strong>60 mobile apps</strong>
+            successfully launched, we know what it takes to craft apps that not only look great but also deliver
+            flawless functionality. From on-demand services and e-commerce platforms to health and fintech applications,
+            we’ve built solutions that serve thousands of users daily. Our development process includes detailed
+            prototyping, UI/UX optimization, robust backend integration, and thorough testing to ensure a seamless
+            experience across all devices and screen sizes. We also prioritize performance, battery optimization, and
+            offline capabilities to ensure your app performs under real-world conditions.
+          </p>
+
+          <p>
+            Our Agile development model ensures flexibility and transparency throughout the project. We involve you in
+            every sprint and milestone, giving you full visibility and control over the app’s evolution. Post-launch, we
+            continue to support your mobile app with regular updates, bug fixes, and feature enhancements. At SoftTech
+            Creation, our goal is to turn your vision into a mobile product that users love — combining design,
+            functionality, and performance into one powerful experience that supports your long-term success in a
+            mobile-driven world.
+          </p>
+
+        </div>
+
+        <div id="ml" class="service-block" style="display: none">
+          <h2>Machine Learning</h2>
+
+          <p>
+            At SoftTech Creation, we empower businesses to harness the true potential of data through our expert Machine
+            Learning (ML) solutions. With the growing demand for intelligent automation and predictive analytics, ML has
+            become a key driver of innovation across industries. Our team specializes in developing custom ML models
+            that solve real-world problems — from forecasting sales and detecting fraud to personalizing user
+            experiences. We begin by understanding your specific business goals and datasets, ensuring that every ML
+            solution we deliver is tailored for impact and efficiency.
+          </p>
+
+          <p>
+            With over <strong>8+ years of experience</strong> in AI and ML and having delivered <strong>50+ ML-powered
+              applications</strong>, we bring a combination of deep technical expertise and business understanding to
+            every project. We work with a wide range of algorithms and tools including regression, classification,
+            clustering, neural networks, and deep learning frameworks like TensorFlow and PyTorch. Our ML pipelines are
+            built to handle tasks such as image recognition, natural language processing (NLP), customer segmentation,
+            recommendation engines, and anomaly detection — all optimized for performance and accuracy. We also handle
+            the full lifecycle: data cleaning, model training, evaluation, and deployment.
+          </p>
+
+          <p>
+            Our approach to ML is rooted in transparency and scalability. Every model we develop is explainable and
+            designed for continuous improvement with feedback loops. We offer deployment options that range from
+            cloud-based APIs to edge devices, depending on your infrastructure needs. At SoftTech Creation, we don’t
+            treat ML as a black box — we help you understand, leverage, and trust the power of intelligent systems.
+            Whether you're integrating smart features into existing platforms or building AI-first products, our team
+            ensures you stay ahead of the curve in today’s data-driven economy.
+          </p>
+
+        </div>
+
+        <div id="uiux" class="service-block" style="display: none">
+          <h2>UI/UX Design</h2>
+          <p>
+            User Interface (UI) and User Experience (UX) design are at the heart of every successful digital product. A
+            well-designed interface not only enhances visual appeal but also guides users intuitively through the
+            application, ensuring clarity and ease of use. Our design philosophy centers on creating interfaces that are
+            clean, modern, and highly functional. Every element—from typography to spacing to color palettes—is chosen
+            thoughtfully to align with your brand identity and user expectations. We design for real people,
+            prioritizing accessibility, responsiveness, and inclusivity across devices and platforms.
+          </p>
+
+          <p>
+            With over <strong>100+ projects</strong> completed and <strong>12+ years of design experience</strong>, our
+            team has mastered the art of combining aesthetics with usability. We employ tools like Figma, Adobe XD, and
+            Sketch to produce interactive prototypes and wireframes that offer a clear vision before development begins.
+            Whether it's a mobile app, SaaS dashboard, or e-commerce platform, we apply user-centered design (UCD)
+            principles and iterative testing to refine every touchpoint. Our design process includes user research,
+            persona development, journey mapping, and usability testing to ensure optimal engagement and retention.
+          </p>
+
+          <p>
+            We believe great design leads to great user trust. Our UI/UX experts work closely with developers and
+            product managers to ensure seamless handoffs and pixel-perfect execution. Every design is scalable and
+            optimized for future enhancements, helping you adapt quickly to changing user needs. From onboarding flows
+            and navigation to animations and micro-interactions, we focus on every detail that influences the overall
+            experience. The result? Intuitive, delightful, and conversion-optimized designs that make your digital
+            product not only usable—but unforgettable.
+          </p>
+
+        </div>
+
+        <div id="api" class="service-block" style="display: none">
+          <h2>API Integration</h2>
+          <p>
+            API integration plays a vital role in building scalable, connected, and data-driven applications. It enables
+            seamless communication between different software systems, allowing you to automate workflows, centralize
+            information, and enhance user experience. Whether it's integrating with CRMs, payment gateways, third-party
+            services, or internal tools, we ensure your systems talk to each other smoothly and securely. Our approach
+            to API integration is structured, reliable, and fully aligned with your business logic and technical
+            environment.
+          </p>
+
+          <p>
+            With experience across <strong>30+ third-party platforms</strong> and the successful implementation of
+            <strong>100+ secure API integrations</strong>, our team has mastered RESTful, SOAP, and GraphQL APIs. We
+            work with a wide range of services including Stripe, Razorpay, PayPal, Google Maps, Twilio, Firebase,
+            Salesforce, and more. We focus on building efficient, low-latency APIs and ensure token-based authentication
+            (OAuth2/JWT), rate limiting, and error handling are properly implemented. Our API solutions are not only
+            robust but also future-proof, supporting both legacy systems and modern cloud platforms.
+          </p>
+
+          <p>
+            We maintain detailed documentation, perform rigorous testing with tools like Postman and Swagger, and ensure
+            each integration is monitored for uptime and performance. Whether you're syncing databases, enabling
+            real-time notifications, or connecting microservices, our team ensures a seamless and secure data flow
+            across all touchpoints. By automating complex processes and reducing manual tasks, our API integrations help
+            businesses save time, reduce errors, and unlock the full potential of their digital ecosystems.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tech-stack-section" id="tech-stack">
+    <br><br><br><br>
+    <h1>Technology Stack</h1>
+    <div class="tech-icons">
+      <div class="tech" data-tech="vue">
+        <img src="{{ url_for('static', filename='vue-icon.png') }}" alt="Vue.js" />
+      </div>
+      <div class="tech" data-tech="wordpress">
+        <img src="{{ url_for('static', filename='wordpress-icon.png') }}" alt="WordPress" />
+      </div>
+      <div class="tech" data-tech="woo">
+        <img src="{{ url_for('static', filename='woo-icon.png') }}" alt="WooCommerce" />
+      </div>
+      <div class="tech" data-tech="node">
+        <img src="{{ url_for('static', filename='node-icon.png') }}" alt="Node.js" />
+      </div>
+      <div class="tech" data-tech="flask">
+        <img src="{{ url_for('static', filename='flask-icon.png') }}" alt="Flask" />
+      </div>
+      <div class="tech" data-tech="python">
+        <img src="{{ url_for('static', filename='python-icon.png') }}" alt="Python" />
+      </div>
+    </div>
+
+    <div class="tech-description-container">
+      <div class="tech-description" id="vue">
+        <h3>Vue.js</h3>
+        <p>Vue.js is a progressive JavaScript framework used to build modern web interfaces. It is lightweight, fast,
+          and highly customizable. Vue's component-based architecture makes UI development efficient, while its
+          reactivity system ensures real-time updates for a seamless user experience.</p>
+      </div>
+      <div class="tech-description" id="wordpress">
+        <h3>WordPress</h3>
+        <p>WordPress is a powerful CMS platform that allows for flexible and scalable website creation. With thousands
+          of themes and plugins, it supports everything from blogs to enterprise-level portals, making content
+          management easy and secure.</p>
+      </div>
+      <div class="tech-description" id="woo">
+        <h3>WooCommerce</h3>
+        <p>WooCommerce is a WordPress-based eCommerce plugin that turns your site into a fully functional online store.
+          It provides features like secure payments, customizable shipping options, and real-time analytics for business
+          growth.</p>
+      </div>
+      <div class="tech-description" id="node">
+        <h3>Node.js</h3>
+        <p>Node.js is a runtime environment that allows for fast, scalable network applications. Its event-driven,
+          non-blocking I/O model is perfect for building real-time web apps like chat systems and APIs.</p>
+      </div>
+      <div class="tech-description" id="flask">
+        <h3>Flask</h3>
+        <p>Flask is a lightweight Python microframework for building secure and maintainable web applications. It’s
+          minimal yet extensible, offering simplicity and flexibility with features like routing, templating, and
+          session handling.</p>
+      </div>
+      <div class="tech-description" id="python">
+        <h3>Python</h3>
+        <p>Python is a versatile and beginner-friendly programming language. Known for its readability and rich
+          ecosystem, it supports web development, data analysis, AI, automation, and more.</p>
+      </div>
+    </div>
+    <br><br>
+  </section>
+  <!-- About Us Section -->
+  <section class="about-section" id="about">
+    <div class="about-container">
+      <div class="about-header">
+        <div class="about-text">
+          <h2>
+            Software Development Company<br />Experienced in Making Their Own
+            Products
+          </h2>
+          <p>
+            Our unique insight on business that comes from first-hand
+            experience aids us in delivering the best custom software solution
+            that can give your company a significant boost.
+          </p>
+          <p>
+            See how far we’ve come from selling products to becoming a
+            prospecting software development company. Digital transformation
+            holds no secrets from us.
+          </p>
+          <a href="#" class="read-more">See our journey →</a>
+        </div>
+        <div class="about-image">
+          <img src="{{ url_for('static', filename='about-us-img.png') }}" alt="About Us Image" />
+        </div>
+      </div>
+
+      <div class="about-metrics">
+        <div class="metric-box">
+          <span class="highlight">+12 Y</span>
+          <p>working on our products</p>
+        </div>
+        <div class="metric-box">
+          <span class="highlight">40</span>
+          <p>very happy clients</p>
+        </div>
+        <div class="metric-box">
+          <span class="highlight">6 Y</span>
+          <p>as a Software House</p>
+        </div>
+        <div class="metric-box">
+          <span class="highlight">+60</span>
+          <p>great projects worldwide</p>
+        </div>
+      </div>
+
+      <div class="about-brands">
+        <p>
+          Our Software Development Services Were Chosen By <strong>+20 Businesses</strong>
+        </p>
+        <div class="clients-logos">
+          <img src="{{ url_for('static', filename='lexus-logo.png') }}" alt="Lexus" />
+          <img src="{{ url_for('static', filename='placester-logo.png') }}" alt="Placester" />
+          <img src="{{ url_for('static', filename='oracle-logo.png') }}" alt="oracle" />
+          <img src="{{ url_for('static', filename='wp-logo.png') }}" alt="WP Codeus" />
+          <img src="{{ url_for('static', filename='suzuki-logo.png') }}" alt="Suzuki" />
+          <img src="{{ url_for('static', filename='bryntum-logo.png') }}" alt="Bryntum" />
+          <img src="{{ url_for('static', filename='shane-logo.png') }}" alt="Shane" />
+          <img src="{{ url_for('static', filename='bmw-logo.png') }}" alt="BMW" />
+          <img src="{{ url_for('static', filename='tata-logo.png') }}" alt="tata" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section" id="faq">
+    <br><br>
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <button class="faq-question">What makes you unique among custom software development companies?<span
+          class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>SoftTech Creation has served over 40+ clients with 100+ custom solutions, combining creativity, scalability,
+          and long-term support. Our in-house product-first mindset sets us apart from typical service companies.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question active">What’s your experience as a custom software development company?<span
+          class="faq-toggle">−</span></button>
+      <div class="faq-answer show">
+        <p>We have 12 years of experience in developing our own successful products. SoftTech Creation has served over
+          40 clients, completed 57 projects, and built long-term relationships with companies like Placester and Shane.
+          We’ve also been recognized by Clutch, DesignRush, and TechReviewer.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What are the costs of customized software development?<span
+          class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>Our projects typically start at $5,000 and scale based on complexity and features. A standard 3-month MVP
+          ranges between $15,000–$30,000 depending on the tech stack and integrations.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How do you ensure the efficiency of the development process?<span
+          class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>We use Agile methodology with 2-week sprints, daily standups, Jira tracking, and CI/CD pipelines. Our average
+          project velocity is 15–20 story points per sprint, allowing transparency and fast iteration.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How do you uphold the standards of the software development cycle?<span
+          class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>SoftTech Creation follows ISO-standard practices, with strict peer code reviews, automated testing, and
+          secure version control. 95% of our deployments pass QA without critical bugs.</p>
+      </div>
+    </div>
+
+    <!-- Extra Questions -->
+    <div class="faq-item">
+      <button class="faq-question">Can you integrate with existing systems?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>Yes, we’ve integrated over 30+ third-party platforms including CRMs, ERPs, payment gateways, and analytics.
+          We ensure seamless data flow via REST APIs and secure token-based auth.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">What industries have you served?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>We’ve delivered solutions for 12+ industries including Healthcare, eCommerce, EdTech, Real Estate, and
+          Fintech. Our largest deployments handled over 100k monthly active users.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">Do you provide post-launch support?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>Yes! 92% of our clients opt for our ongoing maintenance plans which include performance monitoring, bug
+          fixing, and feature enhancements. SLAs range from 24 to 72 hours based on severity.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How long does it take to build a project?<span class="faq-toggle">+</span></button>
+      <div class="faq-answer">
+        <p>On average, MVPs take 8–12 weeks, mid-sized platforms 3–6 months, and complex enterprise solutions 6–12
+          months. We offer detailed roadmaps after the discovery phase.</p>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+<script>
+  const techItems = document.querySelectorAll('.tech');
+  const descriptions = document.querySelectorAll('.tech-description');
+
+  techItems.forEach(item => {
+    item.addEventListener('mouseenter', () => {
+      const tech = item.getAttribute('data-tech');
+      descriptions.forEach(desc => {
+        desc.classList.remove('active');
+        if (desc.id === tech) {
+          desc.classList.add('active');
+        }
+      });
+    });
+  });
+
+
+  const faqButtons = document.querySelectorAll('.faq-question');
+
+  faqButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const currentlyOpen = document.querySelector('.faq-answer.show');
+      const currentlyActive = document.querySelector('.faq-question.active');
+
+      // Close previously open
+      if (currentlyOpen && currentlyOpen !== button.nextElementSibling) {
+        currentlyOpen.classList.remove('show');
+      }
+      if (currentlyActive && currentlyActive !== button) {
+        currentlyActive.classList.remove('active');
+        currentlyActive.querySelector('.faq-toggle').textContent = '+';
+      }
+
+      // Toggle current one
+      const answer = button.nextElementSibling;
+      const icon = button.querySelector('.faq-toggle');
+      const isOpen = answer.classList.contains('show');
+
+      if (isOpen) {
+        answer.classList.remove('show');
+        button.classList.remove('active');
+        icon.textContent = '+';
+      } else {
+        answer.classList.add('show');
+        button.classList.add('active');
+        icon.textContent = '−';
+      }
+    });
+  });
+</script>
+
+<style>
+  #chat-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    text-align: center;
+    font-size: 30px;
+    line-height: 60px;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+  }
+
+  #chat-icon:hover {
+    transform: scale(1.1);
+  }
+
+  #chat-box {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 420px;
+    height: 500px;
+    background-color: #f4f7fb;
+    color: #212529;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+    overflow: hidden;
+    font-family: "Segoe UI", sans-serif;
+    transition: transform 0.3s ease;
+  }
+
+  #chat-box-header {
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    text-align: center;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+  }
+
+  #chat-box-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #ffffff;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .chat-message {
+    max-width: 75%;
+    padding: 10px 15px;
+    border-radius: 18px;
+    line-height: 1.5;
+    word-wrap: break-word;
+    margin-bottom: 10px;
+  }
+
+  .chat-user {
+    align-self: flex-end;
+    background: linear-gradient(135deg, #00695c, #26a69a);
+    color: white;
+    border-bottom-right-radius: 0;
+  }
+
+  .chat-bot {
+    align-self: flex-start;
+    background: linear-gradient(135deg, #f1f8e9, #e3f2fd);
+    color: #00796b;
+    border-bottom-left-radius: 0;
+    text-align: justify;
+    /* Justified text for answers */
+  }
+
+  #chat-box-input {
+    display: flex;
+    border-top: 1px solid #ccc;
+    background: white;
+  }
+
+  #chat-box-input input {
+    flex: 1;
+    border: none;
+    padding: 12px 15px;
+    outline: none;
+    font-size: 14px;
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+  }
+
+  #chat-box-input button {
+    border: none;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+  }
+
+  /* Loading spinner */
+  #loading {
+    display: none;
+    margin: 15px auto;
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    animation: spin 2s linear infinite;
+  }
+
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+</style>
+
+<div id="chat-icon" onclick="toggleChatBox()">💬</div>
+
+<div id="chat-box">
+  <div id="chat-box-header">Chat with us</div>
+  <div id="chat-box-body">
+    <div class="chat-message chat-bot">
+      <em>Hi there! How can I assist you today?</em>
+    </div>
+
+  </div>
+  <div id="loading"></div>
+  <div id="chat-box-input">
+    <input type="text" id="chat-input" placeholder="Type your message..." onkeypress="handleKey(event)" />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+
+<script>
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  window.addEventListener('scroll', () => {
+    const scrollPos = window.scrollY + 100;
+
+    navLinks.forEach(link => {
+      const section = document.querySelector(link.getAttribute('href'));
+      if (
+        section.offsetTop <= scrollPos &&
+        section.offsetTop + section.offsetHeight > scrollPos
+      ) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      }
+    });
+  });
+
+  function toggleChatBox() {
+    const chatBox = document.getElementById("chat-box");
+    chatBox.style.display =
+      chatBox.style.display === "none" || chatBox.style.display === "" ?
+        "flex" :
+        "none";
+  }
+
+  function handleKey(e) {
+    if (e.key === "Enter") sendMessage();
+  }
+
+  let lastUserMessageTime = new Date().getTime();
+
+  function sendMessage() {
+    const input = document.getElementById("chat-input");
+    const msg = input.value.trim();
+    if (msg === "") return;
+
+    const chatBody = document.getElementById("chat-box-body");
+    const loadingSpinner = document.getElementById("loading");
+
+    // Update user activity timestamp
+    lastUserMessageTime = new Date().getTime();
+
+    // User message
+    const userMsg = document.createElement("div");
+    userMsg.className = "chat-message chat-user";
+    userMsg.textContent = msg;
+    chatBody.appendChild(userMsg);
+    chatBody.scrollTop = chatBody.scrollHeight;
+
+    // Show loading spinner
+    loadingSpinner.style.display = "block";
+
+    // Send to backend
+    fetch("/patient/chat", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ message: msg }),
+    })
+      .then((response) => response.json())
+      .then((data) => {
+        loadingSpinner.style.display = "none";
+
+        const botReply = document.createElement("div");
+        botReply.className = "chat-message chat-bot";
+        botReply.innerHTML = `<strong>Bot:</strong> ${data.answer}`;
+        chatBody.appendChild(botReply);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      })
+      .catch((error) => {
+        loadingSpinner.style.display = "none";
+
+        const errorMsg = document.createElement("div");
+        errorMsg.className = "chat-message chat-bot";
+        errorMsg.textContent = "Something went wrong. Please try again.";
+        chatBody.appendChild(errorMsg);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      });
+
+    input.value = "";
+  }
+
+  // Auto-conclude if no user activity for 30 seconds
+  setInterval(() => {
+    const now = new Date().getTime();
+    if (now - lastUserMessageTime > 30000) {
+      fetch("/patient/check_inactivity")
+        .then(res => res.json())
+        .then(data => {
+          if (data.timeout) {
+            const chatBody = document.getElementById("chat-box-body");
+            const botMsg = document.createElement("div");
+            botMsg.className = "chat-message chat-bot";
+            botMsg.innerHTML = `<strong>Bot:</strong> ${data.message}`;
+            chatBody.appendChild(botMsg);
+            chatBody.scrollTop = chatBody.scrollHeight;
+            // Reset timer to avoid repeat messages
+            lastUserMessageTime = now;
+          }
+        });
+    }
+  }, 30000); // Checks every 10 seconds
+</script>
+
+
+
+
+
+
+<!-- <script>
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  window.addEventListener('scroll', () => {
+    const scrollPos = window.scrollY + 100;
+
+    navLinks.forEach(link => {
+      const section = document.querySelector(link.getAttribute('href'));
+      if (
+        section.offsetTop <= scrollPos &&
+        section.offsetTop + section.offsetHeight > scrollPos
+      ) {
+        navLinks.forEach(l => l.classList.remove('active'));
+        link.classList.add('active');
+      }
+    });
+  });
+
+  function toggleChatBox() {
+    const chatBox = document.getElementById("chat-box");
+    chatBox.style.display =
+      chatBox.style.display === "none" || chatBox.style.display === "" ?
+        "flex" :
+        "none";
+  }
+
+  function handleKey(e) {
+    if (e.key === "Enter") sendMessage();
+  }
+
+  function sendMessage() {
+    const input = document.getElementById("chat-input");
+    const msg = input.value.trim();
+    if (msg === "") return;
+
+    const chatBody = document.getElementById("chat-box-body");
+    const loadingSpinner = document.getElementById("loading");
+
+    // User message
+    const userMsg = document.createElement("div");
+    userMsg.className = "chat-message chat-user";
+    userMsg.textContent = msg;
+    chatBody.appendChild(userMsg);
+    chatBody.scrollTop = chatBody.scrollHeight;
+
+    // Show loading spinner
+    loadingSpinner.style.display = "block";
+
+    // Send to backend
+    fetch("/patient/chat", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        message: msg
+      }),
+    })
+      .then((response) => response.json())
+      .then((data) => {
+        // Hide loading spinner
+        loadingSpinner.style.display = "none";
+
+        const botReply = document.createElement("div");
+        botReply.className = "chat-message chat-bot";
+        botReply.innerHTML = `<strong>Bot:</strong> ${data.answer}`;
+        chatBody.appendChild(botReply);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      })
+      .catch((error) => {
+        // Hide loading spinner
+        loadingSpinner.style.display = "none";
+
+        const errorMsg = document.createElement("div");
+        errorMsg.className = "chat-message chat-bot";
+        errorMsg.textContent = "Something went wrong. Please try again.";
+        chatBody.appendChild(errorMsg);
+        chatBody.scrollTop = chatBody.scrollHeight;
+      });
+
+    input.value = "";
+  }
+</script> -->
+
+<script>
+  function showContent(id) {
+    const sections = document.querySelectorAll('.service-block');
+    sections.forEach((sec) => (sec.style.display = 'none'));
+    document.getElementById(id).style.display = 'block';
+  }
+
+  document.querySelectorAll(".services-menu ul li:not(.services-Head)").forEach(item => {
+    item.addEventListener("click", () => {
+      document.querySelectorAll(".services-menu ul li.active").forEach(li => li.classList.remove("active"));
+      item.classList.add("active");
+
+    });
+  });
+
+</script>
+
+</html>
